@@ -1,5 +1,10 @@
 Welcome to the documentation wiki!
 
+## 📚 Topics
+* [System](https://github.com/uwdesign/documentation/wiki/Systems)
+* [Credentials](https://github.com/uwdesign/documentation/wiki/Credentials)
+* _See page list on the right_
+
 ## 🎪 UW Design Shows
 * **2020** : [Site](https://2020.uwdesignshow.com), [Documentation](https://github.com/uwdesign/documentation/wiki/2020), [GitHub Repo](https://github.com/uwdesign/2020)
 * **2019** : [Site](https://2019.uwdesignshow.com), [GitHub Repo](https://github.com/uwdesign/2019)

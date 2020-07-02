@@ -21,8 +21,15 @@ Since uwdesign----.com pattern has been dropped, we are using subdomain to serve
 * 2013 - [2013.uwdesignshow.com](https://2013.uwdesignshow.com)
 * 2012 - [2012.uwdesignshow.com](https://2012.uwdesignshow.com)
 
-## 📖 How to add a subdomain
+## 📖 How to add a subdomain to SiteGround
 1. Go to CloudFlare DNS
-2. Add a CNAME record and point it to `sg.uwdesignshow.com`  for sites hosting on SiteGround. Unless, otherwise. (i.e. proxy-ssl.webflow.com for Webflow)
+2. Add a CNAME record and point it to `sg.uwdesignshow.com`  for sites hosting on SiteGround.
 3. Go to SiteGround and add a subdomain.
 4. Point the subdomain to the correct folder.
+
+## How to add a subdomain for other services
+i.e. Webflow
+1. Go to CloudFlare DNS
+2. Add a CNAME record and point it to `proxy-ssl.webflow.com`  for sites hosting on SiteGround.
+3. ⚠️ Turn off CloudFlare's proxy (orange cloud) to prevent conflicts.
+_You can try turning on to see if there is no conflict_

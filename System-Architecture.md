@@ -4,7 +4,7 @@
 3. **[UW Dept Shared Hosting](https://itconnect.uw.edu/connect/web-publishing/shared-hosting/)** - Not in use, Ovid environment
 
 ### ⚡️ Infrastucture
-1. [**CloudFlare**](https://www.cloudflare.com) - CDN Caching, [Domain Name](https://github.com/uwdesign/documentation/wiki/Domain-Names) Service
+1. [**CloudFlare**](https://www.cloudflare.com) - CDN, Static Content Caching, [Domain Name](https://github.com/uwdesign/documentation/wiki/Domain-Names) Service
 2. **[Heroku](https://dashboard.heroku.com/apps) x [Weserv.nl](http://images.weserv.nl)** - Proxy to Responsive image processing 
 (This is a reverse proxy to the weserv.nl - see [src](https://github.com/uwdesign/images)) [![Heroku App Status](http://heroku-shields.herokuapp.com/uwdesign-images)](https://images.uwdesignshow.com/?auth=uw)
 

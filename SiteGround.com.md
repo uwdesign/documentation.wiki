@@ -4,7 +4,8 @@ _Note: this account is also hosting [teachingresource.aiga.org](http://teachingr
 ## DNS - Domain Name Systems
 Even though we are using CloudFlare as DNS services, SiteGround's server still need to know which folder/process should they point the subdomain to.
 
-🚩 `.htaccess` files inside folders tells the server where to direct the traffic to. Avoid editing this file, as it may take down the website entirely.
+🚩 `.htaccess` files inside folders tells the server where to direct the traffic to. This file is used to redirect all uwdesingshow.com to the `public_html`/`craft`/`web` folder, where Craft CMS will serve page dynamically. Other files under `public_html`/`craft`/`web` is serve statically or without Craft CMS.    
+🚨 Avoid editing this file, as it may take down the website entirely.
 
 ## Folder Structure
 `public_html`  

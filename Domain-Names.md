@@ -20,3 +20,4 @@ Since uwdesign----.com pattern has been dropped, we are using subdomain to serve
 * 2013 - [2013.uwdesignshow.com](https://2013.uwdesignshow.com)
 * 2012 - [2012.uwdesignshow.com](https://2012.uwdesignshow.com)
 
+## 📖 How to add a subdomain

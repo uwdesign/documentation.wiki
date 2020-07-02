@@ -40,4 +40,5 @@ To overcome Blocking, precache your images before the site goes live or use [ima
 ## 🛠 Technical 
 * Nginx Docker is used to relay requests to weserv.nl
 * uwdesign/images store source code of weserv.nl just in case the service shuts down
-* the Heroku branch of uwdesign/images contains the Heroku and Nginx config
+* the Heroku branch of uwdesign/images contains the Heroku and Nginx config, which deploys through a pipeline when there is a new push.
+

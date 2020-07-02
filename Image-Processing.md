@@ -4,6 +4,9 @@ You can decide to use this image processing or not. The **system is complex**, h
  It is used in the 2020 website to improve the user's experience with slow internet connection.
 
 ## 🛠 Usage
+
+![WeServ Documentation Page](https://github.com/uwdesign/documentation/blob/master/assets/weserv.png?raw=true)
+
 1. See [images.webserv.nl](https://images.webserv.nl) on how to use the service.
 2. Use images.uwdesignshow.com instead of images.weserv.nl. Every request must be accompanied by 🔑 `auth=uw` token.
 3. ⚠️Pre-cache the images by simply loading images and pages before hand ⚠️

@@ -5,7 +5,8 @@
 
 ### ⚡️ Infrastucture
 1. [**CloudFlare**](https://www.cloudflare.com) - CDN Caching, Domain Name Service
-2. **[Heroku](https://dashboard.heroku.com/apps) >>> [Weserv.nl](http://images.weserv.nl)** - [![Heroku App Status](http://heroku-shields.herokuapp.com/uwdesign-images)](https://uwdesign-images.herokuapp.com) Proxy to Responsive image processing (This is a reverse proxy to the weserv.nl - see [src](https://github.com/uwdesign/images))
+2. **[Heroku](https://dashboard.heroku.com/apps) x [Weserv.nl](http://images.weserv.nl)** - Proxy to Responsive image processing 
+(This is a reverse proxy to the weserv.nl - see [src](https://github.com/uwdesign/images)) [![Heroku App Status](http://heroku-shields.herokuapp.com/uwdesign-images)](https://images.uwdesignshow.com/?auth=uw)
 
 
 ### 🛎 Services 

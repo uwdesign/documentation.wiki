@@ -1,7 +1,7 @@
 Head over to [ua.siteground.com](https://ua.siteground.com) access cPanel. 
 _Note: this account is also hosting [teachingresource.aiga.org](http://teachingresource.aiga.org)_
 
-## DNS - Domain Name Systems
+## 🚩 DNS - Domain Name Systems
 Even though we are using CloudFlare as DNS services, SiteGround's server still need to know which folder/process should they point the subdomain to.
 
 ![Siteground DNS UI](https://github.com/uwdesign/documentation/blob/master/assets/siteground-dns.png?raw=true)
@@ -9,10 +9,10 @@ Even though we are using CloudFlare as DNS services, SiteGround's server still n
 1. Use DNS editor in cPanel to create and point to folder
 2. Go to CloudFlare DNS and add a CNAME record with your subdomain and point it to `uwdesignshow.com`.
 
-🚩 `.htaccess` files inside folders tells the server where to direct the traffic to. This file is used to redirect all uwdesingshow.com to the `public_html`/`craft`/`web` folder, where Craft CMS will serve page dynamically. Other files under `public_html`/`craft`/`web` is serve statically or without Craft CMS.    
-🚨 Avoid editing this file, as it may take down the website entirely.
+`.htaccess` files inside folders tells the server where to direct the traffic to. 🚨 Avoid editing this file, as it may take down the website entirely. This file is used to redirect all uwdesingshow.com to the `public_html`/`craft`/`web` folder, where Craft CMS will serve page dynamically. Other files under `public_html`/`craft`/`web` is serve statically or without Craft CMS.    
 
-## Folder Structure
+
+## 🗂 Folder Structure
 `public_html`  
  |-- `uwdesignshow.com`        👻     _placeholder folder for domain, do not delete_    
  |-- `teachingresource.aiga.org`        👩‍🏫     _Anabelle's [teachingresource.aiga.org](http://teachingresource.aiga.org)_    

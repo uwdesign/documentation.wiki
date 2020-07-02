@@ -1,4 +1,5 @@
-To prevent misuse, every request must have auth=uw.
+## Usage
+To prevent misuse, every request must have auth=uw token. Checked by CloudFlare firewall.
 
 ## ⚠️ Limitations
 * 700 images per 3 minutes. (Overuse - blocked for an hour ⏱)

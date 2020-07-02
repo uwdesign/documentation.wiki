@@ -6,15 +6,15 @@ Welcome to the documentation wiki!
 * _See page list on the right_
 
 ## 🎪 UW Design Shows
-* **2020** : [Site](https://2020.uwdesignshow.com), [Documentation](https://github.com/uwdesign/documentation/wiki/2020), [GitHub Repo](https://github.com/uwdesign/2020)
-* **2019** : [Site](https://2019.uwdesignshow.com), [GitHub Repo](https://github.com/uwdesign/2019)
-* **2018** : [Site](https://2018.uwdesignshow.com), [GitHub Repo](https://github.com/uwdesign/2018)
-* **2017** : [Site](https://2017.uwdesignshow.com)
-* **2016** : [Site](https://2016.uwdesignshow.com)
+* **2020** : Webflow, [Site](https://2020.uwdesignshow.com), [Documentation](https://github.com/uwdesign/documentation/wiki/2020), [GitHub Repo](https://github.com/uwdesign/2020)
+* **2019** : CraftCMS, [Site](https://2019.uwdesignshow.com), [GitHub Repo](https://github.com/uwdesign/2019)
+* **2018** : CraftCMS, [Site](https://2018.uwdesignshow.com), [GitHub Repo](https://github.com/uwdesign/2018)
+* **2017** : Webflow, [Site](https://2017.uwdesignshow.com)
+* **2016** : WordPress, [Site](https://2016.uwdesignshow.com)
 * **2015** : [Site](https://2015.uwdesignshow.com)
 * **2014** : [Site](https://2014.uwdesignshow.com), [GitHub Repo](https://github.com/uwdesign/2014)
-* **2013** : [Site](https://2013.uwdesignshow.com), [GitHub Repo](https://github.com/uwdesign/2013)
-* **2012** : [Site](https://2012.uwdesignshow.com)
+* **2013** : PHP, [Site](https://2013.uwdesignshow.com), [GitHub Repo](https://github.com/uwdesign/2013)
+* **2012** : PHP, [Site](https://2012.uwdesignshow.com)
 * **2010 & 2011** sites are missing
 * **2009** : [Site](https://2016.uwdesignshow.com)
 * **2008** : [Site](https://2015.uwdesignshow.com)

@@ -8,7 +8,7 @@ _Cloudflare.com and Cloudflare app on siteground.com's cPanel are different. We 
 * Images - [images.uwdesignshow.com](https://images.uwdesignshow.com/?auth=uw)
 * SiteGround - [sg.uwdesignshow.com](https://sg.uwdesignshow.com)
 
-## Year
+## 🗓 Year
 Since uwdesign----.com pattern has been dropped, we are using subdomain to serve previous year's website.
 * _xxxx - add your subdomain by heading over to cloudflare_
 * 2020 - [2020.uwdesignshow.com](https://2020.uwdesignshow.com)

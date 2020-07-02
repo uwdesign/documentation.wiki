@@ -27,7 +27,7 @@ Since uwdesign----.com pattern has been dropped, we are using subdomain to serve
 3. Go to SiteGround and add a subdomain.
 4. Point the subdomain to the correct folder.
 
-## How to add a subdomain for other services
+## 📖 How to add a subdomain for other services
 i.e. Webflow
 1. Go to CloudFlare DNS
 2. Add a CNAME record and point it to `proxy-ssl.webflow.com`  for sites hosting on SiteGround.

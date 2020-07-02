@@ -4,10 +4,12 @@ You can decide to use this image processing or not. The **system is complex**, h
  It is used in the 2020 website to improve the user's experience with slow internet connection.
 
 ## 🛠 Usage
-1. See images.webserv.nl on how to use the service.
+1. See [images.webserv.nl](images.webserv.nl) on how to use the service.
 2. Use images.uwdesignshow.com instead of images.weserv.nl. Every request must be accompanied by `auth=uw` token
 3. ⚠️Pre-cache the images by simply loading images and pages before hand ⚠️
-4. If you need to clear cache, do not purge all cache.
+4. If you need to clear cache, go to [Cloudflare](https://dash.cloudflare.com/77116120c9fd315b2d038ba1d1b3a8e9/uwdesignshow.com/caching/configuration). Use custom purge, do not purge all cache. 🚨 This will slow down the other sites.
+
+You can also use lazy loading and responsive images by using [LazySize](https://github.com/aFarkas/lazysizes)
 
 ## ⚠️ Limitations
 * Pre-caching is limited 700 images per 3 minutes. (Overusage - blocked for an hour ⏱)

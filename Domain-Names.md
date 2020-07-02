@@ -1,6 +1,5 @@
 uwdesignshow.com is registered on [Siteground.com](Siteground.com), however the name servers (NS records) are pointed to [Cloudflare.com](Cloudflare.com). 
-_We are not using Cloudflare from the cPanel on siteground.com_
-
+_Cloudflare.com and Cloudflare app on siteground.com's cPanel are different. We are using Cloudflare.com_
 ## Resources 
 * GitHub Pages - [gh.uwdesignshow.com](gh.uwdesignshow.com)
 * Images - [images.uwdesignshow.com](images.uwdesignshow.com/?auth=uw)

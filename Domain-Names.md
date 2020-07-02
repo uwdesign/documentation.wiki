@@ -22,7 +22,7 @@ Since uwdesign----.com pattern has been dropped, we are using subdomain to serve
 * 2012 - [2012.uwdesignshow.com](https://2012.uwdesignshow.com)
 
 ## 📖 How to add a subdomain
-1. Head over to CloudFlare DNS
+1. Go to CloudFlare DNS
 2. Add a CNAME record and point it to `sg.uwdesignshow.com`  for sites hosting on SiteGround. Unless, otherwise.
-3. Headover to SiteGround and add a subdomain.
+3. Go to SiteGround and add a subdomain.
 4. Point the subdomain to the correct folder.

@@ -1,10 +1,10 @@
-[images.uwdesignshow.com](images.uwdesignshow.com) | Optional | Powered by Heroku x Cloudflare x images.weserv.nl
+[images.uwdesignshow.com](https://images.uwdesignshow.com) | Optional | Powered by Heroku x Cloudflare x images.weserv.nl
 
 You can decide to use this image processing or not. The **system is complex**, however the **implementation is really simple**.
  It is used in the 2020 website to improve the user's experience with slow internet connection.
 
 ## 🛠 Usage
-1. See [images.webserv.nl](images.webserv.nl) on how to use the service.
+1. See [images.webserv.nl](https://images.webserv.nl) on how to use the service.
 2. Use images.uwdesignshow.com instead of images.weserv.nl. Every request must be accompanied by 🔑 `auth=uw` token.
 3. ⚠️Pre-cache the images by simply loading images and pages before hand ⚠️
 4. If you need to clear cache, go to [Cloudflare](https://dash.cloudflare.com/77116120c9fd315b2d038ba1d1b3a8e9/uwdesignshow.com/caching/configuration). Use custom purge, do not purge all cache. 🚨 This will slow down the other sites.
@@ -15,7 +15,7 @@ You can also use this with lazy loading and responsive images by using [LazySize
 * Pre-caching is limited **700 images per 3 minutes**. (Overusage - blocked for an hour ⏱)
 * **70 million pixels** max. 
 
-To overcome Blocking, precache your images before the site goes live or use [images.weserv.nl](images.weserv.nl) directly (the same image limit still applies per user IP).
+To overcome Blocking, precache your images before the site goes live or use [images.weserv.nl](https://images.weserv.nl) directly (the same image limit still applies per user IP).
 
 ## 📖 Explanation
 

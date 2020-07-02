@@ -12,8 +12,8 @@ You can decide to use this image processing or not. The **system is complex**, h
 You can also use this with lazy loading and responsive images by using [LazySize](https://github.com/aFarkas/lazysizes)
 
 ## ⚠️ Limitations
-* Pre-caching is limited 700 images per 3 minutes. (Overusage - blocked for an hour ⏱)
-* 70 million pixels max. 
+* Pre-caching is limited **700 images per 3 minutes**. (Overusage - blocked for an hour ⏱)
+* **70 million pixels** max. 
 
 To overcome Blocking, precache your images before the site goes live or use [images.weserv.nl](images.weserv.nl) directly (the same image limit still applies per user IP).
 

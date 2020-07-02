@@ -12,4 +12,4 @@
 ### 🛎 Services 
 1. [**Google Analytics**](https://analytics.google.com/) - UA-169201967-1
 
-See _Credentials_ for logins.
+See [_Credentials_](https://github.com/uwdesign/documentation/wiki/Credentials) for logins.

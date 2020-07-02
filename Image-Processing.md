@@ -1,7 +1,7 @@
 To prevent misuse, every request must have auth=uw.
 
 ## Limitations
-* 700 images per 3 minutes. (Blocked for an hour)
+* 700 images per 3 minutes. (Overuse - blocked for an hour)
 * 70 million pixels max. 
 
 To overcome Blocking, preload your images before the site goes live or use [images.weserv.nl](images.weserv.nl) directly (the image limit still applies per IP).

@@ -1,8 +1,14 @@
 Head over to [ua.siteground.com](https://ua.siteground.com) access cPanel. (the industry-standard for hosting websites.)
 _Note: this account is also hosting [teachingresource.aiga.org](http://teachingresource.aiga.org)_
+
+## DNS - Domain Name Systems
+Even though we are using CloudFlare as DNS services, SiteGround's server still need to know which folder/process should they point the subdomain to.
+
+🚩 `.htaccess` files inside folders tells the server where to direct the traffic to. Avoid editing this file, as it may take down the website entirely.
+
 ## Folder Structure
 `public_html`  
- |-- `uwdesignshow.com`        👻     _auto generated placeholder folder for domain_    
+ |-- `uwdesignshow.com`        👻     _placeholder folder for domain, do not delete_    
  |-- `teachingresource.aiga.org`        👩‍🏫     _Anabelle's [teachingresource.aiga.org](http://teachingresource.aiga.org)_    
  |-- `craft`  
  |    |-- `web`        🏠     **www.uwdesignshow.com lands here**  
@@ -19,7 +25,7 @@ _Note: this account is also hosting [teachingresource.aiga.org](http://teachingr
  |              |-- `uw2018`  
  |              |-- `uw2019`  
  |              \`-- `uw2020`  
- |-- `2020`        👻     _auto generated placeholder folder for subdomains_  
+ |-- `2020`        👻     _placeholder folder for subdomains, do not delete_  
  |-- `2019`  
  |-- `2018`  
  |-- `2017`  

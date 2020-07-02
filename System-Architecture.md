@@ -11,6 +11,6 @@
 
 ### 🛎 Services 
 1. [**Google Analytics**](https://analytics.google.com/) - UA-169201967-1
-2. [**LogFlare**](https://logflare.app/dashboard) - Advanced CloudFlare logs, which can be use for analytics. _i.e. For browsers that block Google Analytics_
+2. [**LogFlare**](https://logflare.app/dashboard) - Advanced CloudFlare logs. Can be imported to Google Data studio for Traffic analysis. _Still works with tracking prevention on_
 
 See [_Credentials_](https://github.com/uwdesign/documentation/wiki/Credentials) for logins.

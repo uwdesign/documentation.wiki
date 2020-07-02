@@ -15,6 +15,8 @@ You can also use this with lazy loading and responsive images by using [LazySize
 * Pre-caching is limited 700 images per 3 minutes. (Overusage - blocked for an hour ⏱)
 * 70 million pixels max. 
 
+To overcome Blocking, precache your images before the site goes live or use [images.weserv.nl](images.weserv.nl) directly (the same image limit still applies per user IP).
+
 ## 📖 Explanation
 
 ### The Image Processing Journey
@@ -26,9 +28,6 @@ You can also use this with lazy loading and responsive images by using [LazySize
 3. If CloudFlare can't find the cache it will request an image from `⚙️ Heroku Reverse Proxy`
 4. `⚙️ Heroku Reverse Proxy` then relay the images request to nearby `☁️ Weserv's Cloudflare`, which if you **pre-cached** the image CloudFlare should be able to quickly serve it! 
 5. If CloudFlare can't find the cache it will request an image from `📸 images.weserve.nl` (Counts towards Image Processing Limit)
-
-To overcome Blocking, preload your images before the site goes live or use [images.weserv.nl](images.weserv.nl) directly (the image limit still applies per IP).
-
 ### FAQs
 
 * **Why are we performing image processing?** because it improve site speed and responsiveness. 

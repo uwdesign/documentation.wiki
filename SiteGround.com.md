@@ -1,4 +1,4 @@
-Head over to [ua.siteground.com](https://ua.siteground.com) access cPanel. (the industry-standard for hosting websites.)
+Head over to [ua.siteground.com](https://ua.siteground.com) access cPanel.
 _Note: this account is also hosting [teachingresource.aiga.org](http://teachingresource.aiga.org)_
 
 ## DNS - Domain Name Systems

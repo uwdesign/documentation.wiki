@@ -1,4 +1,3 @@
-# Private Documentation
 Welcome to the documentation wiki!
 
 ## System 

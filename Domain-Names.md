@@ -3,9 +3,10 @@ _Cloudflare.com and Cloudflare app on siteground.com's cPanel are different. We 
 
 ![CloudFlare DNS Panel](https://offsprout.com/wp-content/uploads/2018/08/cloudflare.png)
 
-## Resources 
+## 🛎 Services 
 * GitHub Pages - [gh.uwdesignshow.com](https://gh.uwdesignshow.com)
 * Images - [images.uwdesignshow.com](https://images.uwdesignshow.com/?auth=uw)
+* SiteGround - [sg.uwdesignshow.com](https://sg.uwdesignshow.com)
 
 ## Year
 Since uwdesign----.com pattern has been dropped, we are using subdomain to serve previous year's website.

@@ -48,6 +48,7 @@ Even though we are using CloudFlare as DNS services, SiteGround's server still n
  \`-- `2006`
 
 ## 🗄 Databases
-CraftCMS  
-2012  
-Aiga
+🐬 MySQL
+`uwdesi46_2012` - 2012 Design Show
+`uwdesi46_uwdesignshow_craft` - Craft CMS
+`uwdesi46_wp461` - Aiga

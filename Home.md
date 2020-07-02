@@ -1,4 +1,4 @@
-Welcome to the documentation wiki!
+Welcome website team!
 
 ## 🎪 UW Design Shows
 * **2020** : Webflow, [Site](https://2020.uwdesignshow.com), [Documentation](https://github.com/uwdesign/documentation/wiki/2020), [GitHub Repo](https://github.com/uwdesign/2020)

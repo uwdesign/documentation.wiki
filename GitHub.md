@@ -5,6 +5,7 @@
 
 ## 📦 GitHub as a Repo
 * Avoid storing personal data in plain sight.
+* GitHub Actions can be use for automation and scripting
 
 ## 📝 Contributing 
 ### Steps to update this repo

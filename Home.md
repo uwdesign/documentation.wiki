@@ -14,5 +14,3 @@ Welcome to the documentation wiki!
 4. Learn more about [MarkDown](https://guides.github.com/features/mastering-markdown/)
 
 _To help us track, use your GitHub account_
-
-Updated on July 2, 2020 by @thipokch

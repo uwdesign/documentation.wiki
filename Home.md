@@ -1,7 +1,7 @@
 Welcome to the documentation wiki!
 
 ## 📚 Topics
-* [System](https://github.com/uwdesign/documentation/wiki/Systems)
+* [System](https://github.com/uwdesign/documentation/wiki/System-Architecture)
 * [Credentials](https://github.com/uwdesign/documentation/wiki/Credentials)
 * _See page list on the right_
 

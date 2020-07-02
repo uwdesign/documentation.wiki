@@ -1,4 +1,4 @@
-uwdesignshow.com is registered on Siteground.com, however the name servers (NS records) are pointed to Cloudflare.com. 
+uwdesignshow.com is registered on [Siteground.com](Siteground.com), however the name servers (NS records) are pointed to [Cloudflare.com](Cloudflare.com). 
 _We are not using Cloudflare from the cPanel on siteground.com_
 
 ## Resources 

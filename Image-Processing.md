@@ -3,7 +3,7 @@ Powered by Heroku x Cloudflare x images.weserv.nl
 ## 📖 Explanation
 `☁️ Our CloudFlare` ⇌ `⚙️ Heroku Reverse Proxy` ⇌ `☁️ Weserv's Cloudflare` ⇌ `📸 images.weserve.nl`
 * **Why are we performing image processing?** because it improve site speed and responsiveness. 
-* **Why don't we just use image.weserv.nl?** because because our site is image heavy and we users might load more than 700 images in 3 minutes. 
+* **Why don't we just use image.weserv.nl?** because users might load more than 700 images in 3 minutes. We use Heroku Reverse Proxy and Cloudflare for multi-layer cache. However make sure to pre-cache the images by simply loading images before hand ⚠️
 
 ## 🛠 Usage
 To prevent misuse, every request must have auth=uw token. Checked by CloudFlare firewall.

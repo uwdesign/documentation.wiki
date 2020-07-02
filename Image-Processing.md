@@ -1,6 +1,7 @@
 Powered by Heroku x Cloudflare x images.weserv.nl
 
-You can decide to use this image processing or not. It is used in the 2020 website to improve the user's experience with slow internet connection.
+You can decide to use this image processing or not. The system is complex, however the implementation is really simple.
+ It is used in the 2020 website to improve the user's experience with slow internet connection.
 
 ## 📖 Explanation
 

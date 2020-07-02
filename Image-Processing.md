@@ -9,7 +9,7 @@ You can decide to use this image processing or not. The **system is complex**, h
 3. ⚠️Pre-cache the images by simply loading images and pages before hand ⚠️
 4. If you need to clear cache, go to [Cloudflare](https://dash.cloudflare.com/77116120c9fd315b2d038ba1d1b3a8e9/uwdesignshow.com/caching/configuration). Use custom purge, do not purge all cache. 🚨 This will slow down the other sites.
 
-You can also use lazy loading and responsive images by using [LazySize](https://github.com/aFarkas/lazysizes)
+You can also use this with lazy loading and responsive images by using [LazySize](https://github.com/aFarkas/lazysizes)
 
 ## ⚠️ Limitations
 * Pre-caching is limited 700 images per 3 minutes. (Overusage - blocked for an hour ⏱)

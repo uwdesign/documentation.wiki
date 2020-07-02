@@ -1,8 +1,10 @@
 ## 📄 GitHub Pages
-When GitHub Pages is turned on for a repository, it should be published to gh.uwdesignshow.com/`repo-name`/
-uwdesign.github.io is the base repository for GitHub pages. Do not rename or remove the repository. 
+* When GitHub Pages is turned on for a repository, it should be published to gh.uwdesignshow.com/`repo-name`/
+* uwdesign.github.io is the base repository for GitHub pages. Do not rename or remove the repository. 
+* the size of each repo is limited to 1GB.
 
-
+## 📦 GitHub as a Repo
+* Avoid storing personal data in plain sight.
 
 ## 📝 Contributing 
 ### Steps to update this repo

@@ -31,5 +31,5 @@ Since uwdesign----.com pattern has been dropped, we are using subdomain to serve
 i.e. Webflow
 1. Go to CloudFlare DNS
 2. Add a CNAME record and point it to `proxy-ssl.webflow.com`  for sites hosting on SiteGround.
-3. ⚠️ Turn off CloudFlare's proxy (orange cloud) to prevent conflicts.
+3. ⚠️ Turn off CloudFlare's proxy (orange cloud) to prevent conflicts.  
 _You can try turning on to see if there is no conflict_

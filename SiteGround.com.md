@@ -6,11 +6,20 @@ _Note: this account is also hosting [teachingresource.aiga.org](http://teachingr
  |-- `uwdesignshow.com`  
  |-- `teachingresource.aiga.org`  
  |-- `craft`  
- |    |-- `web`  
- |    |    |-- `uploads`  
- |    |    \`-- `resources`  
- |    |              \`-- `resources`  
- |    \`-- `template`  
+ |    |-- `web`        🏠 _www.uwdesignshow.com_  
+ |    |    |-- `uploads`        📸 _uploaded files used for page generation_  
+ |    |    |         |-- `asterisks`  
+ |    |    |         |-- `images`   
+ |    |    |         |-- `student-photos`  
+ |    |    |         \`-- `student-videos`  
+ |    |    \`-- `resources`        🗄 _static files for templates_  
+ |    |              |-- `uw2018`  
+ |    |              |-- `uw2019`  
+ |    |              \`-- `uw2020`  
+ |    \`-- `template`        📝 _twig templates used for page generation_    
+ |              |-- `uw2018`  
+ |              |-- `uw2019`  
+ |              \`-- `uw2020`  
  |-- `2020`  
  |-- `2019`  
  |-- `2018`  
@@ -25,5 +34,5 @@ _Note: this account is also hosting [teachingresource.aiga.org](http://teachingr
  |-- `2009`  
  |-- `2008`  
  |-- `2007`  
- |-- `2006`
+ \`-- `2006`
 

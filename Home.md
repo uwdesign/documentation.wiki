@@ -6,7 +6,7 @@ Welcome to the documentation wiki!
 2. 2016 wordpress is unstable on uw shared hosting
 
 
-## 📝 Documentation 
+## 📝 Contributing 
 ### Steps to update this repo
 1. Create your GitHub account and add yourself as a collaborator on this repo.
 2. Accept the invitation.

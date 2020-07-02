@@ -1,3 +1,3 @@
 _Sensitive Info_
 
-Please **update** new credentials here.
+For security, all credentials are stored using [LastPass](https://lastpass.com/). Same login password as GitHub.

@@ -1,4 +1,4 @@
-uwdesignshow.com is registered on [Siteground.com](https://Siteground.com), however the name servers (NS records) are pointed to [Cloudflare.com](https://Cloudflare.com). 
+uwdesignshow.com is registered on [Siteground.com](https://Siteground.com), however the name servers (NS records) are pointed to [Cloudflare.com](https://dash.cloudflare.com/77116120c9fd315b2d038ba1d1b3a8e9/uwdesignshow.com/dns). 
 _Cloudflare.com and Cloudflare app on siteground.com's cPanel are different. We are using Cloudflare.com_
 
 ![CloudFlare DNS Panel](https://offsprout.com/wp-content/uploads/2018/08/cloudflare.png)

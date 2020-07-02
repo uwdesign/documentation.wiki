@@ -1,8 +1,13 @@
-## Resources
+uwdesignshow.com is registered on Siteground.com, however the name servers (NS records) are pointed to Cloudflare.com. 
+_We are not using Cloudflare from the cPanel on siteground.com_
+
+## Resources 
 * GitHub Pages - [gh.uwdesignshow.com](gh.uwdesignshow.com)
 * Images - [images.uwdesignshow.com](images.uwdesignshow.com/?auth=uw)
 
 ## Year
+Since uwdesign----.com pattern has been dropped, we are using subdomain to serve previous year's website.
+* _xxxx - add your subdomain by heading over to cloudflare_
 * 2020 - [2020.uwdesignshow.com](2020.uwdesignshow.com)
 * 2019 - [2019.uwdesignshow.com](2019.uwdesignshow.com)
 * 2018 - [2018.uwdesignshow.com](2018.uwdesignshow.com)
@@ -12,3 +17,4 @@
 * 2014 - [2014.uwdesignshow.com](2014.uwdesignshow.com)
 * 2013 - [2013.uwdesignshow.com](2013.uwdesignshow.com)
 * 2012 - [2012.uwdesignshow.com](2012.uwdesignshow.com)
+

@@ -32,4 +32,4 @@ To overcome Blocking, precache your images before the site goes live or use [ima
 
 * **Why are we performing image processing?** because it improve site speed and responsiveness. 
 * **Why don't we just use image.weserv.nl?** because users might be blocked from loading more than 700 images in 3 minutes. We use Heroku Reverse Proxy and Cloudflare for multi-layer cache to reduce the number of calls to weserv.nl. 
-* **Why are we using 2 Cloudflare layers?** because we want to maximize the use of cache as much as possible. Image processing are slow!
+* **Why are we using 2 Cloudflare layers?** because we want to maximize the use of cache as much as possible. Image processing are slow! Plus, we can analyze the traffic from our CloudFlare or LogFlare!

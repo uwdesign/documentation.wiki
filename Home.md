@@ -24,7 +24,7 @@ Welcome to the documentation wiki!
 ## 📝 Contributing 
 ### Steps to update this repo
 1. Create your GitHub account and add yourself as a collaborator on this repo.
-2. Accept the invitation.
+2. Accept the [invitation](https://github.com/uwdesign/documentation/invitations).
 3. You can edit right in GitHub or [Prose.io](prose.io)
 4. Learn more about [MarkDown](https://guides.github.com/features/mastering-markdown/)
 

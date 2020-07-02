@@ -1,7 +1,7 @@
 Powered by Heroku x Cloudflare x images.weserv.nl
 
 ## 📖 Explanation
-`images.uwdesignshow.com` ⇌ `☁️ Our CloudFlare` ⇌ `⚙️ Heroku Reverse Proxy` ⇌ `☁️ Weserv's Cloudflare` ⇌ `images.weserve.nl` ⇌ `Given image url`
+`☁️ Our CloudFlare` ⇌ `⚙️ Heroku Reverse Proxy` ⇌ `☁️ Weserv's Cloudflare` ⇌ `images.weserve.nl`
 
 ## 🛠 Usage
 To prevent misuse, every request must have auth=uw token. Checked by CloudFlare firewall.

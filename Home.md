@@ -12,7 +12,7 @@ Welcome to the documentation wiki!
 * **2018** : CraftCMS, [Site](https://2018.uwdesignshow.com), [GitHub Repo](https://github.com/uwdesign/2018)
 * **2017** : Webflow, [Site](https://2017.uwdesignshow.com)
 * **2016** : WordPress, [Site](https://2016.uwdesignshow.com)
-* **2015** : [Site](https://2015.uwdesignshow.com)
+* **2015** : Unknown platform + Tumblr, [Site](https://2015.uwdesignshow.com)
 * **2014** : [Site](https://2014.uwdesignshow.com), [GitHub Repo](https://github.com/uwdesign/2014)
 * **2013** : PHP, [Site](https://2013.uwdesignshow.com), [GitHub Repo](https://github.com/uwdesign/2013)
 * **2012** : PHP, [Site](https://2012.uwdesignshow.com)

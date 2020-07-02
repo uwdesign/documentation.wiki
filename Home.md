@@ -3,7 +3,8 @@ Welcome to the documentation wiki!
 ## 📚 Topics
 * [System](https://github.com/uwdesign/documentation/wiki/System-Architecture)
 * [Credentials](https://github.com/uwdesign/documentation/wiki/Credentials)
-* _See page list on the right_
+* [Domain Names](https://github.com/uwdesign/documentation/wiki/Domain-Names)
+* _More on the right sidebar_
 
 ## 🎪 UW Design Shows
 * **2020** : Webflow, [Site](https://2020.uwdesignshow.com), [Documentation](https://github.com/uwdesign/documentation/wiki/2020), [GitHub Repo](https://github.com/uwdesign/2020)

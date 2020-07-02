@@ -1,0 +1,13 @@
+### 🏠 Hosting
+1. [**SiteGround**](http://ua.siteground.com) - Primary hosting, Great for dynamic content
+2. [**GitHub**](https://github.com/uwdesign) - Free hosting for Static Content, Public can see the source code
+3. **[UW Dept Shared Hosting](https://itconnect.uw.edu/connect/web-publishing/shared-hosting/)** - Not in use, Ovid environment
+
+### ⚡️ Infrastucture
+1. [**CloudFlare**](https://www.cloudflare.com) - CDN Caching, Domain Name Service
+2. **[Heroku](https://dashboard.heroku.com/apps) x [Weserv.nl](http://images.weserv.nl)** - Responsive image processing (This is a reverse proxy to the weserv.nl - see [src](https://github.com/uwdesign/images))
+
+### 🛎 Services 
+1. [**Google Analytics**](https://analytics.google.com/) - UA-169201967-1
+
+See _Credentials_ for logins.

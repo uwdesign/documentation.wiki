@@ -1,3 +1,5 @@
+Powered by Heroku x Cloudflare x images.weserv.nl
+
 ## 🛠 Usage
 To prevent misuse, every request must have auth=uw token. Checked by CloudFlare firewall.
 

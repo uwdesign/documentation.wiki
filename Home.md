@@ -1,8 +1,20 @@
 Welcome to the documentation wiki!
 
 ## 🎪 UW Design Shows
-* **2020** : [Documentation](https://github.com/uwdesign/documentation/wiki/2020) [GitHub Repo](https://github.com/uwdesign/2020)
-
+* **2020** : [Site](https://2020.uwdesignshow.com), [Documentation](https://github.com/uwdesign/documentation/wiki/2020), [GitHub Repo](https://github.com/uwdesign/2020)
+* **2019** : [Site](https://2019.uwdesignshow.com)
+* **2018** : [Site](https://2018.uwdesignshow.com)
+* **2017** : [Site](https://2017.uwdesignshow.com)
+* **2016** : [Site](https://2016.uwdesignshow.com)
+* **2015** : [Site](https://2015.uwdesignshow.com)
+* **2014** : [Site](https://2014.uwdesignshow.com)
+* **2013** : [Site](https://2013.uwdesignshow.com)
+* **2012** : [Site](https://2012.uwdesignshow.com)
+* **2010 & 2011** sites are missing
+* **2009** : [Site](https://2016.uwdesignshow.com)
+* **2008** : [Site](https://2015.uwdesignshow.com)
+* **2007** : [Site](https://2014.uwdesignshow.com)
+* **2006** : [Site](https://2013.uwdesignshow.com)
 
 ## ⚠️ Known Issues
 1. 2010 & 2011 sites are missing

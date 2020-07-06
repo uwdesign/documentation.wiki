@@ -18,3 +18,6 @@
                 |-- `uw2018`  
                 |-- `uw2019`  
                 \`-- `uw2020`  
+
+## 📥 Importing Data
+Use the Feedme plugin to import data
